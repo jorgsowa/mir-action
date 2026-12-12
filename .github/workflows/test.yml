@@ -22,7 +22,7 @@ jobs:
 
       - name: Run MIR with default inputs
         id: mir
-        uses: ./
+        uses: $/
         with:
           path: tests/fixture
 
