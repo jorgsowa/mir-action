@@ -1,0 +1,32 @@
+name: Test
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions: {}
+
+jobs:
+  action:
+    name: Run action
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Run MIR with default inputs
+        id: mir
+        uses: ./
+        with:
+          path: tests/fixture
+
+      - name: Check version output
+        env:
+          MIR_VERSION: ${{ steps.mir.outputs.version }}
+        run: test -n "$MIR_VERSION"
