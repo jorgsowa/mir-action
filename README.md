@@ -35,7 +35,7 @@ The action installs MIR `0.86.0` by default. For reproducible builds, pin the ac
 | --- | --- | --- |
 | `path` | `.` | PHP file or directory to analyze. |
 | `version` | `0.86.0` | Exact MIR Cargo crate version to install. |
-| `php-version` | `8.5` | PHP language version MIR should target. |
+| `php-version` | `8.6` | PHP language version MIR should target. |
 | `arguments` | `[]` | Extra CLI arguments as a JSON array of strings. |
 
 For example, to request JSON output without exposing workflow inputs to shell evaluation:

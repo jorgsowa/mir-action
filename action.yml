@@ -17,7 +17,7 @@ inputs:
   php-version:
     description: PHP language version MIR should target.
     required: false
-    default: '8.5'
+    default: '8.6'
   arguments:
     description: Additional MIR CLI arguments as a JSON array, for example ["--format", "json"].
     required: false
